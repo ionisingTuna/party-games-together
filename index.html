@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>party games together</title>
+  <meta name="description" content="A pile of small party games for one phone, passed round a group.">
+  <meta name="theme-color" content="#12101c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#/" aria-label="party games together, home">
+        <img class="brand-mark" src="icon.svg" alt="" width="22" height="22">
+        <span class="brand-text">party games together</span>
+      </a>
+      <div class="topbar-tools">
+        <span class="version" id="version" aria-label="version">v0.1.0</span>
+        <button class="icon-btn" id="fullscreen-btn" type="button" aria-label="Go full screen" hidden>
+          <span aria-hidden="true">⛶</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="app" class="app" tabindex="-1"></main>
+
+    <footer class="footer">
+      <p>One phone, passed round the group. Nothing to install, no accounts.</p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
